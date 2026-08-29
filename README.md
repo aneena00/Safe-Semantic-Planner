@@ -42,10 +42,10 @@ stale are reprocessed, instead of re-running the search over the whole graph.
 | File | Description |
 |---|---|
 | `safe_planner.cpp` | Complete, self-contained C++17 implementation, including six demonstration test cases in `main()`. No external dependencies. |
-| `PCCST503_Design_Report.docx` | Algorithm design, data structures, heuristic, safety computation, pseudocode, and time/space complexity analysis. |
-| `PCCST503_Experimental_Results.docx` | Verified output of all six test cases: paths, costs, safety margins, reliability, explored states, timing, and memory. |
-| `PCCST503_User_Manual.docx` | How to compile, run, and interpret the program's output. |
-| `PCCST503_Demonstration.docx` | A presentation/viva script for walking through the six test cases live. |
+| `Design_Report.docx` | Algorithm design, data structures, heuristic, safety computation, pseudocode, and time/space complexity analysis. |
+| `Experimental_Results.docx` | Verified output of all six test cases: paths, costs, safety margins, reliability, explored states, timing, and memory. |
+| `User_Manual.docx` | How to compile, run, and interpret the program's output. |
+| `Demonstration.docx` | A presentation/viva script for walking through the six test cases live. |
 
 ## Build & Run
 
